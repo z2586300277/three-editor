@@ -1,5 +1,11 @@
 # 🍃数字孪生 - 低代码 - 组态编辑器🍁 - <img src="https://visitor-badge.laobi.icu/badge?page_id=three_editor" >
 
+- 国内首款开源 - Ai数字孪生3D编辑器 - 全面拥抱Ai 永久免费、无任何限制、无需商用授权！
+
+- 预览地址 https://ylfq.github.io/three-editor/#/editor
+
+- 企业合作 北京优悦幻光科技有限公司 官网：https://ciyuan3d.com | https://threehub.cn
+
 - 🍏新一代更强大编辑器地址 https://z2586300277.github.io/threejs-editor/#/editor
 
 - 百度搜索 three 编辑器 、three.js 编辑器、 three js 编辑器关键字，第一个就是，点星⭐。
